@@ -514,5 +514,16 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-01T16:00:33Z"
+  },
+  {
+    "title": "Molo San Vincenzo Lighthouse",
+    "keywords": [
+      "molo",
+      "san",
+      "vincenzo",
+      "lighthouse"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-02T04:00:30Z"
   }
 ]
