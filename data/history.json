@@ -1,17 +1,5 @@
 [
   {
-    "title": "What is the full meaning of RAM?",
-    "keywords": [
-      "general",
-      "knowledge",
-      "full",
-      "meaning",
-      "ram"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-09T03:12:33Z"
-  },
-  {
     "title": "In which year did Ghana gain independence?",
     "keywords": [
       "general",
@@ -549,5 +537,14 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-03T17:15:26Z"
+  },
+  {
+    "title": "Edgar Bastidas",
+    "keywords": [
+      "edgar",
+      "bastidas"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-03T19:45:23Z"
   }
 ]
