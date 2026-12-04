@@ -1,17 +1,5 @@
 [
   {
-    "title": "In which year did Ghana gain independence?",
-    "keywords": [
-      "general",
-      "knowledge",
-      "which",
-      "year",
-      "ghana"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-09T03:26:28Z"
-  },
-  {
     "title": "Triplax elongata",
     "keywords": [
       "triplax",
@@ -546,5 +534,15 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-03T19:45:23Z"
+  },
+  {
+    "title": "HMS Cornwall (1692)",
+    "keywords": [
+      "hms",
+      "cornwall",
+      "1692"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-04T04:00:36Z"
   }
 ]
