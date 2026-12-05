@@ -1,15 +1,5 @@
 [
   {
-    "title": "Snoopy's Street Fair",
-    "keywords": [
-      "snoopy's",
-      "street",
-      "fair"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-10T11:45:20Z"
-  },
-  {
     "title": "mengapa kucing bisa “melihat” sinar ultraviolet, padahal manusia tidak",
     "keywords": [
       "mengapa",
@@ -541,5 +531,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-05T20:15:19Z"
+  },
+  {
+    "title": "Dr. Sirajul Islam Medical College",
+    "keywords": [
+      "dr",
+      "sirajul",
+      "islam",
+      "medical",
+      "college"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-05T23:19:22Z"
   }
 ]
