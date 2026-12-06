@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa kucing bisa “melihat” sinar ultraviolet, padahal manusia tidak",
-    "keywords": [
-      "mengapa",
-      "kucing",
-      "bisa",
-      "melihat",
-      "sinar"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-11T12:00:32Z"
-  },
-  {
     "title": "David Bromstad",
     "keywords": [
       "david",
@@ -543,5 +531,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-05T23:19:22Z"
+  },
+  {
+    "title": "What is the official language of Costa Rica?",
+    "keywords": [
+      "geography",
+      "official",
+      "language",
+      "costa",
+      "rica"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-06T19:30:26Z"
   }
 ]
