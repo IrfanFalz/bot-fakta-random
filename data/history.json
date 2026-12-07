@@ -1,14 +1,5 @@
 [
   {
-    "title": "David Bromstad",
-    "keywords": [
-      "david",
-      "bromstad"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-11T14:45:23Z"
-  },
-  {
     "title": "mengapa kucing bisa mendengar suara ultrasonik yang tidak terdengar manusia, tapi tidak bisa melihat cahaya ultraviolet seperti serangga",
     "keywords": [
       "mengapa",
@@ -543,5 +534,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-06T19:30:26Z"
+  },
+  {
+    "title": "Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?",
+    "keywords": [
+      "general",
+      "knowledge",
+      "which",
+      "three",
+      "astronauts"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-07T06:00:35Z"
   }
 ]
