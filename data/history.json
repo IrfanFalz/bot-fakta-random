@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa kucing bisa mendengar suara ultrasonik yang tidak terdengar manusia, tapi tidak bisa melihat cahaya ultraviolet seperti serangga",
-    "keywords": [
-      "mengapa",
-      "kucing",
-      "bisa",
-      "mendengar",
-      "suara"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-12T11:00:31Z"
-  },
-  {
     "title": "I Can Do All Things",
     "keywords": [
       "i",
@@ -546,5 +534,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-07T06:00:35Z"
+  },
+  {
+    "title": "kenapa bau popcorn yang baru dimasak di bioskop bisa terasa sampai ke luar gedung",
+    "keywords": [
+      "bau",
+      "popcorn",
+      "baru",
+      "dimasak",
+      "bioskop"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-08T02:15:26Z"
   }
 ]
