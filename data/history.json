@@ -1,17 +1,5 @@
 [
   {
-    "title": "HTML is what type of language?",
-    "keywords": [
-      "science",
-      "computers",
-      "html",
-      "type",
-      "language"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-13T19:45:22Z"
-  },
-  {
     "title": "In which country is the city of Rio de Janeiro?",
     "keywords": [
       "geography",
@@ -549,5 +537,16 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-09T18:45:22Z"
+  },
+  {
+    "title": "Ghost Riders (Outlaws album)",
+    "keywords": [
+      "ghost",
+      "riders",
+      "outlaws",
+      "album"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-10T03:45:20Z"
   }
 ]
