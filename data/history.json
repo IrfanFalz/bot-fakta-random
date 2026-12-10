@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa suara kucing yang mengeong terdengar lebih tinggi saat mereka berada di ruangan berkarpet dibandingkan di lantai kayu",
-    "keywords": [
-      "suara",
-      "kucing",
-      "mengeong",
-      "terdengar",
-      "lebih"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-15T03:00:30Z"
-  },
-  {
     "title": "Manfred Schüler (speed skater)",
     "keywords": [
       "manfred",
@@ -548,5 +536,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-10T05:45:21Z"
+  },
+  {
+    "title": "kenapa kucing bisa “menggigit” listrik statis saat menyentuh permukaan plastik, padahal mereka tidak punya saraf listrik khusus",
+    "keywords": [
+      "kucing",
+      "bisa",
+      "menggigit",
+      "listrik",
+      "statis"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-10T21:15:24Z"
   }
 ]
