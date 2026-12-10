@@ -1,17 +1,5 @@
 [
   {
-    "title": "In which country is the city of Rio de Janeiro?",
-    "keywords": [
-      "geography",
-      "which",
-      "country",
-      "city",
-      "rio"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-14T07:00:29Z"
-  },
-  {
     "title": "kenapa suara kucing yang mengeong terdengar lebih tinggi saat mereka berada di ruangan berkarpet dibandingkan di lantai kayu",
     "keywords": [
       "suara",
@@ -548,5 +536,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-10T03:45:20Z"
+  },
+  {
+    "title": "What is a fundamental element of the Gothic style of architecture?",
+    "keywords": [
+      "art",
+      "fundamental",
+      "element",
+      "gothic",
+      "style"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-10T05:45:21Z"
   }
 ]
