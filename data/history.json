@@ -1,15 +1,5 @@
 [
   {
-    "title": "Randy D. Dunn",
-    "keywords": [
-      "randy",
-      "d",
-      "dunn"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-16T15:45:23Z"
-  },
-  {
     "title": "Clarksburg School (Clarksburg, Maryland)",
     "keywords": [
       "clarksburg",
@@ -544,5 +534,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-11T01:45:23Z"
+  },
+  {
+    "title": "mengapa kucing bisa “melompat” lebih tinggi daripada tinggi tubuhnya ketika mereka mengejar cahaya laser",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "bisa",
+      "melompat",
+      "lebih"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-11T06:15:22Z"
   }
 ]
