@@ -1,17 +1,5 @@
 [
   {
-    "title": "Manfred Schüler (speed skater)",
-    "keywords": [
-      "manfred",
-      "sch",
-      "ler",
-      "speed",
-      "skater"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-15T19:30:26Z"
-  },
-  {
     "title": "Randy D. Dunn",
     "keywords": [
       "randy",
@@ -548,5 +536,13 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-10T21:15:24Z"
+  },
+  {
+    "title": "Technosexual",
+    "keywords": [
+      "technosexual"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-11T01:45:23Z"
   }
 ]
