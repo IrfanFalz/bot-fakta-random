@@ -1,15 +1,5 @@
 [
   {
-    "title": "Clarksburg School (Clarksburg, Maryland)",
-    "keywords": [
-      "clarksburg",
-      "school",
-      "maryland"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-17T05:30:26Z"
-  },
-  {
     "title": "What is the collective noun for a group of crows?",
     "keywords": [
       "animals",
@@ -546,5 +536,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-11T06:15:22Z"
+  },
+  {
+    "title": "kenapa kucing bisa “melompat” jauh lebih tinggi daripada anjing meski berat badan mereka hampir sama",
+    "keywords": [
+      "kucing",
+      "bisa",
+      "melompat",
+      "jauh",
+      "lebih"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-11T08:00:32Z"
   }
 ]
