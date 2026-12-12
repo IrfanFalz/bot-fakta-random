@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa kucing bisa “menjaga” suhu tubuhnya tetap stabil saat berada di ruang ber-ac 16°c, padahal mereka tidak memakai pakaian",
-    "keywords": [
-      "kucing",
-      "bisa",
-      "menjaga",
-      "suhu",
-      "tubuhnya"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-18T21:45:22Z"
-  },
-  {
     "title": "Bergen IK",
     "keywords": [
       "bergen",
@@ -547,5 +535,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-11T11:30:28Z"
+  },
+  {
+    "title": "mengapa kucing bisa “menyerap” listrik statis dari permukaan karpet dan kadang‑kadang malah memicu percikan kecil saat menyentuh logam",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "bisa",
+      "menyerap",
+      "listrik"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-12T07:45:19Z"
   }
 ]
