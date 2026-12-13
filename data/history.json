@@ -1,17 +1,5 @@
 [
   {
-    "title": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
-    "keywords": [
-      "animals",
-      "k",
-      "p",
-      "large",
-      "flightless"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-19T04:33:40Z"
-  },
-  {
     "title": "What comes after a Million, a Billion, and a Trillion?",
     "keywords": [
       "science",
@@ -548,5 +536,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-13T03:45:21Z"
+  },
+  {
+    "title": "mengapa bau busuk pada hujan pertama setelah musim kemarau terasa lebih tajam daripada bau tanah basah biasa",
+    "keywords": [
+      "mengapa",
+      "bau",
+      "busuk",
+      "pada",
+      "hujan"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-13T23:45:25Z"
   }
 ]
