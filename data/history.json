@@ -1,17 +1,5 @@
 [
   {
-    "title": "What comes after a Million, a Billion, and a Trillion?",
-    "keywords": [
-      "science",
-      "mathematics",
-      "comes",
-      "after",
-      "million"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-20T00:45:22Z"
-  },
-  {
     "title": "C2orf72",
     "keywords": [
       "c2orf72"
@@ -548,5 +536,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-13T23:45:25Z"
+  },
+  {
+    "title": "mengapa kucing bisa “melihat” suhu tubuh manusia tanpa menyentuhnya",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "bisa",
+      "melihat",
+      "suhu"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-14T07:45:20Z"
   }
 ]
