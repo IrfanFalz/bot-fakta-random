@@ -1,13 +1,5 @@
 [
   {
-    "title": "C2orf72",
-    "keywords": [
-      "c2orf72"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-20T20:45:22Z"
-  },
-  {
     "title": "kenapa air laut terasa lebih “manis” daripada air tawar saat kamu meneteskan sedikit ke lidah",
     "keywords": [
       "air",
@@ -548,5 +540,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-14T07:45:20Z"
+  },
+  {
+    "title": "kenapa kucing bisa \"mendengar\" frekuensi ultrasonik yang manusia tidak dapat dengar, dan apa hubungannya dengan kemampuan mereka menangkap getaran pada daun-daun",
+    "keywords": [
+      "kucing",
+      "bisa",
+      "mendengar",
+      "frekuensi",
+      "ultrasonik"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-15T03:45:22Z"
   }
 ]
