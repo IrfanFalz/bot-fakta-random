@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa air laut terasa lebih “manis” daripada air tawar saat kamu meneteskan sedikit ke lidah",
-    "keywords": [
-      "air",
-      "laut",
-      "terasa",
-      "lebih",
-      "manis"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-21T11:15:19Z"
-  },
-  {
     "title": "kenapa kucing bisa “melompat” di atas permukaan air saat hujan deras",
     "keywords": [
       "kucing",
@@ -552,5 +540,16 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-15T03:45:22Z"
+  },
+  {
+    "title": "Gábor Egressy (footballer)",
+    "keywords": [
+      "g",
+      "bor",
+      "egressy",
+      "footballer"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-15T20:15:24Z"
   }
 ]
