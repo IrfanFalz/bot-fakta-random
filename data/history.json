@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa kucing bisa “melompat” di atas permukaan air saat hujan deras",
-    "keywords": [
-      "kucing",
-      "bisa",
-      "melompat",
-      "atas",
-      "permukaan"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-22T04:45:18Z"
-  },
-  {
     "title": "mengapa air di dalam botol plastik bisa terasa “berbau” berbeda setelah disimpan di dalam kulkas selama seminggu",
     "keywords": [
       "mengapa",
@@ -551,5 +539,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-15T20:15:24Z"
+  },
+  {
+    "title": "What is Grumpy Cat's real name?",
+    "keywords": [
+      "animals",
+      "grumpy",
+      "cat's",
+      "real",
+      "name"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-16T16:15:25Z"
   }
 ]
