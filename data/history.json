@@ -1,14 +1,5 @@
 [
   {
-    "title": "Forbes Carlile",
-    "keywords": [
-      "forbes",
-      "carlile"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-23T05:00:33Z"
-  },
-  {
     "title": "kenapa suara gurita ketika menyalakan lampu bioluminesen di kedalaman laut terdengar seperti nada musik klasik",
     "keywords": [
       "suara",
@@ -555,5 +546,15 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-17T08:45:24Z"
+  },
+  {
+    "title": "AFL North Coast",
+    "keywords": [
+      "afl",
+      "north",
+      "coast"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-17T12:15:25Z"
   }
 ]
