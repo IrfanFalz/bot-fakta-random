@@ -1,15 +1,5 @@
 [
   {
-    "title": "Fabio Dal Cin",
-    "keywords": [
-      "fabio",
-      "dal",
-      "cin"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-22T22:45:22Z"
-  },
-  {
     "title": "Forbes Carlile",
     "keywords": [
       "forbes",
@@ -553,5 +543,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-17T06:45:22Z"
+  },
+  {
+    "title": "kenapa suara gemuruh petir terdengar lebih keras di malam hari dibandingkan siang, padahal energi lepasannya sama",
+    "keywords": [
+      "suara",
+      "gemuruh",
+      "petir",
+      "terdengar",
+      "lebih"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-17T08:45:24Z"
   }
 ]
