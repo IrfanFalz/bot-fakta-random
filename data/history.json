@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa suara gurita ketika menyalakan lampu bioluminesen di kedalaman laut terdengar seperti nada musik klasik",
-    "keywords": [
-      "suara",
-      "gurita",
-      "ketika",
-      "menyalakan",
-      "lampu"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-23T16:15:26Z"
-  },
-  {
     "title": "mengapa kucing tidak bisa merasakan rasa manis, padahal manusia dan banyak hewan lain bisa",
     "keywords": [
       "mengapa",
@@ -556,5 +544,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-17T12:15:25Z"
+  },
+  {
+    "title": "What is the name of the poker hand containing three of a kind and a pair?",
+    "keywords": [
+      "general",
+      "knowledge",
+      "name",
+      "poker",
+      "hand"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-17T14:15:28Z"
   }
 ]
