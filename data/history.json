@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa kucing tidak bisa merasakan rasa manis, padahal manusia dan banyak hewan lain bisa",
-    "keywords": [
-      "mengapa",
-      "kucing",
-      "tidak",
-      "bisa",
-      "merasakan"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-24T02:45:22Z"
-  },
-  {
     "title": "Felipe Álvarez",
     "keywords": [
       "felipe",
@@ -556,5 +544,14 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-17T14:15:28Z"
+  },
+  {
+    "title": "Dalaly Kafumu",
+    "keywords": [
+      "dalaly",
+      "kafumu"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-18T10:30:33Z"
   }
 ]
