@@ -1,14 +1,5 @@
 [
   {
-    "title": "Felipe Álvarez",
-    "keywords": [
-      "felipe",
-      "lvarez"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-24T18:00:32Z"
-  },
-  {
     "title": "kenapa kucing bisa \"melompat\" lebih tinggi dari tubuhnya ketika melihat laser pointer",
     "keywords": [
       "kucing",
@@ -553,5 +544,14 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-18T10:30:33Z"
+  },
+  {
+    "title": "Ashok Mehta",
+    "keywords": [
+      "ashok",
+      "mehta"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-19T01:30:32Z"
   }
 ]
