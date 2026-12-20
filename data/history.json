@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa kucing bisa “mendengar” getaran listrik di dalam dinding, padahal telinga mereka cuma untuk suara",
-    "keywords": [
-      "kucing",
-      "bisa",
-      "mendengar",
-      "getaran",
-      "listrik"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-25T21:00:32Z"
-  },
-  {
     "title": "Moonbase 3",
     "keywords": [
       "moonbase",
@@ -551,5 +539,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-20T01:45:25Z"
+  },
+  {
+    "title": "This mobile OS held the largest market share in 2012.",
+    "keywords": [
+      "science",
+      "computers",
+      "mobile",
+      "os",
+      "held"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-20T12:45:26Z"
   }
 ]
