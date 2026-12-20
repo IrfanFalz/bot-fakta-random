@@ -1,14 +1,5 @@
 [
   {
-    "title": "Moonbase 3",
-    "keywords": [
-      "moonbase",
-      "3"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-26T12:00:31Z"
-  },
-  {
     "title": "mengapa gurita punya tiga hati, tapi tidak pernah mengalami “broken heart” saat dipisah‑pisahkan lengan",
     "keywords": [
       "mengapa",
@@ -551,5 +542,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-20T12:45:26Z"
+  },
+  {
+    "title": "mengapa bau keringat manusia bisa mengundang nyamuk lebih banyak daripada bau tubuh yang bersih",
+    "keywords": [
+      "mengapa",
+      "bau",
+      "keringat",
+      "manusia",
+      "bisa"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-20T20:15:38Z"
   }
 ]
