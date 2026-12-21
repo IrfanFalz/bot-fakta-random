@@ -1,17 +1,5 @@
 [
   {
-    "title": "In computing, what does MIDI stand for?",
-    "keywords": [
-      "science",
-      "computers",
-      "computing",
-      "midi",
-      "stand"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-11-26T17:45:23Z"
-  },
-  {
     "title": "mengapa suara kucing bisa “menyanyi” lebih tinggi ketika mereka sedang melihat laser pointer",
     "keywords": [
       "mengapa",
@@ -551,5 +539,14 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-21T03:00:36Z"
+  },
+  {
+    "title": "Bumthang language",
+    "keywords": [
+      "bumthang",
+      "language"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-21T04:45:26Z"
   }
 ]
