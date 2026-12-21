@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa gurita punya tiga hati, tapi tidak pernah mengalami “broken heart” saat dipisah‑pisahkan lengan",
-    "keywords": [
-      "mengapa",
-      "gurita",
-      "punya",
-      "tiga",
-      "hati"
-    ],
-    "source": "ai",
-    "timestamp": "2026-11-26T13:45:20Z"
-  },
-  {
     "title": "In computing, what does MIDI stand for?",
     "keywords": [
       "science",
@@ -554,5 +542,14 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-20T20:15:38Z"
+  },
+  {
+    "title": "Kim Dyer",
+    "keywords": [
+      "kim",
+      "dyer"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-21T03:00:36Z"
   }
 ]
