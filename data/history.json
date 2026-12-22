@@ -1,14 +1,5 @@
 [
   {
-    "title": "Alvis Salamander",
-    "keywords": [
-      "alvis",
-      "salamander"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-28T17:30:26Z"
-  },
-  {
     "title": "Siege (Mason book)",
     "keywords": [
       "siege",
@@ -547,5 +538,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-22T01:15:47Z"
+  },
+  {
+    "title": "mengapa air di laut terasa lebih “manis” saat kamu berenang di dekat terumbu karang dibandingkan di tengah laut terbuka",
+    "keywords": [
+      "mengapa",
+      "air",
+      "laut",
+      "terasa",
+      "lebih"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-22T21:24:22Z"
   }
 ]
