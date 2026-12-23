@@ -1,14 +1,5 @@
 [
   {
-    "title": "Mannopeptimycin glycopeptide",
-    "keywords": [
-      "mannopeptimycin",
-      "glycopeptide"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-30T04:15:21Z"
-  },
-  {
     "title": "kenapa suara kucing yang mengeong bisa membuat manusia merasa lebih tenang, padahal frekuensinya jauh dari nada musik terapi",
     "keywords": [
       "suara",
@@ -552,5 +543,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-23T01:42:45Z"
+  },
+  {
+    "title": "mengapa kucing tidak pernah mengidap malaria meski sering tidur di tempat lembab seperti gudang atau kebun",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "tidak",
+      "pernah",
+      "mengidap"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-23T04:30:34Z"
   }
 ]
