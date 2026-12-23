@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa suara kucing yang mengeong bisa membuat manusia merasa lebih tenang, padahal frekuensinya jauh dari nada musik terapi",
-    "keywords": [
-      "suara",
-      "kucing",
-      "mengeong",
-      "bisa",
-      "membuat"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-01T00:15:22Z"
-  },
-  {
     "title": "How many teeth does an adult rabbit have?",
     "keywords": [
       "animals",
@@ -555,5 +543,15 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-23T04:30:34Z"
+  },
+  {
+    "title": "Dixie Chicken (bar)",
+    "keywords": [
+      "dixie",
+      "chicken",
+      "bar"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-23T15:00:40Z"
   }
 ]
