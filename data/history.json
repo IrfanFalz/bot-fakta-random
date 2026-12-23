@@ -1,15 +1,5 @@
 [
   {
-    "title": "Siege (Mason book)",
-    "keywords": [
-      "siege",
-      "mason",
-      "book"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-11-29T10:00:30Z"
-  },
-  {
     "title": "Mannopeptimycin glycopeptide",
     "keywords": [
       "mannopeptimycin",
@@ -550,5 +540,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-22T21:24:22Z"
+  },
+  {
+    "title": "kenapa bau bawang putih yang kita hirup setelah mengupas bisa membuat otak terasa “lebih tajam” sesaat",
+    "keywords": [
+      "bau",
+      "bawang",
+      "putih",
+      "kita",
+      "hirup"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-23T01:42:45Z"
   }
 ]
