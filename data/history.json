@@ -1,16 +1,5 @@
 [
   {
-    "title": "Molo San Vincenzo Lighthouse",
-    "keywords": [
-      "molo",
-      "san",
-      "vincenzo",
-      "lighthouse"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-12-02T04:00:30Z"
-  },
-  {
     "title": "Philip Dowson",
     "keywords": [
       "philip",
@@ -547,5 +536,14 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-24T11:30:46Z"
+  },
+  {
+    "title": "Rachel Fuller",
+    "keywords": [
+      "rachel",
+      "fuller"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-24T17:00:41Z"
   }
 ]
