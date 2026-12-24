@@ -1,17 +1,5 @@
 [
   {
-    "title": "Which computer language would you associate Django framework with?",
-    "keywords": [
-      "science",
-      "computers",
-      "which",
-      "computer",
-      "language"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-01T16:00:33Z"
-  },
-  {
     "title": "Molo San Vincenzo Lighthouse",
     "keywords": [
       "molo",
@@ -547,5 +535,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-24T07:45:29Z"
+  },
+  {
+    "title": "mengapa suara kucing yang mengeong terdengar lebih melengking ketika mereka berada di dalam lift",
+    "keywords": [
+      "mengapa",
+      "suara",
+      "kucing",
+      "mengeong",
+      "terdengar"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-24T11:30:46Z"
   }
 ]
