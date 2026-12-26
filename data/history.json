@@ -1,17 +1,5 @@
 [
   {
-    "title": "Which of the following languages does NOT use the Latin alphabet?",
-    "keywords": [
-      "geography",
-      "which",
-      "following",
-      "languages",
-      "not"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-03T04:45:25Z"
-  },
-  {
     "title": "mengapa gurita bisa mengubah warna kulitnya bahkan saat tidur, padahal otaknya sedang “offline”",
     "keywords": [
       "mengapa",
@@ -548,5 +536,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-25T13:15:26Z"
+  },
+  {
+    "title": "Which Russian oblast forms a border with Poland?",
+    "keywords": [
+      "geography",
+      "which",
+      "russian",
+      "oblast",
+      "forms"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-26T09:30:33Z"
   }
 ]
