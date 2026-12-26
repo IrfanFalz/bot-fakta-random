@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa gurita bisa mengubah warna kulitnya bahkan saat tidur, padahal otaknya sedang “offline”",
-    "keywords": [
-      "mengapa",
-      "gurita",
-      "bisa",
-      "mengubah",
-      "warna"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-03T17:15:26Z"
-  },
-  {
     "title": "Edgar Bastidas",
     "keywords": [
       "edgar",
@@ -548,5 +536,15 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-26T09:30:33Z"
+  },
+  {
+    "title": "Green and Pleasant Land",
+    "keywords": [
+      "green",
+      "pleasant",
+      "land"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-26T13:15:26Z"
   }
 ]
