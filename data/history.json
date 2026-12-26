@@ -1,15 +1,5 @@
 [
   {
-    "title": "HMS Cornwall (1692)",
-    "keywords": [
-      "hms",
-      "cornwall",
-      "1692"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-12-04T04:00:36Z"
-  },
-  {
     "title": "Hermann Mejía",
     "keywords": [
       "hermann",
@@ -548,5 +538,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-26T19:30:33Z"
+  },
+  {
+    "title": "mengapa air laut yang menguap di atas laut terdengar seperti \"suara bisik\" yang lebih pelan daripada uap air dari sungai",
+    "keywords": [
+      "mengapa",
+      "air",
+      "laut",
+      "menguap",
+      "atas"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-26T22:30:45Z"
   }
 ]
