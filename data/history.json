@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa bau popcorn yang baru dimasak di bioskop bisa terasa sampai ke luar gedung",
-    "keywords": [
-      "bau",
-      "popcorn",
-      "baru",
-      "dimasak",
-      "bioskop"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-08T02:15:26Z"
-  },
-  {
     "title": "What is a polygon with eight sides called?",
     "keywords": [
       "science",
@@ -549,5 +537,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-29T04:00:41Z"
+  },
+  {
+    "title": "mengapa kucing bisa melihat jejak magnetik pada permukaan logam, padahal mereka bukan burung migrasi",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "bisa",
+      "melihat",
+      "jejak"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-29T09:30:31Z"
   }
 ]
