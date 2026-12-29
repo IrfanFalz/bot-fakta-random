@@ -1,17 +1,5 @@
 [
   {
-    "title": "What is a polygon with eight sides called?",
-    "keywords": [
-      "science",
-      "mathematics",
-      "polygon",
-      "eight",
-      "sides"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-08T22:30:31Z"
-  },
-  {
     "title": "What prime number comes next after 19?",
     "keywords": [
       "science",
@@ -549,5 +537,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-29T09:30:31Z"
+  },
+  {
+    "title": "How many colors are there in a rainbow?",
+    "keywords": [
+      "general",
+      "knowledge",
+      "many",
+      "colors",
+      "there"
+    ],
+    "source": "trivia",
+    "timestamp": "2026-12-29T14:45:30Z"
   }
 ]
