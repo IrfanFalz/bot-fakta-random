@@ -1,17 +1,5 @@
 [
   {
-    "title": "Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?",
-    "keywords": [
-      "general",
-      "knowledge",
-      "which",
-      "three",
-      "astronauts"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-07T06:00:35Z"
-  },
-  {
     "title": "kenapa bau popcorn yang baru dimasak di bioskop bisa terasa sampai ke luar gedung",
     "keywords": [
       "bau",
@@ -549,5 +537,17 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-28T08:00:39Z"
+  },
+  {
+    "title": "kenapa suara kucing saat menggeram terdengar lebih dalam saat mereka sedang stres dibandingkan saat mereka santai",
+    "keywords": [
+      "suara",
+      "kucing",
+      "saat",
+      "menggeram",
+      "terdengar"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-29T04:00:41Z"
   }
 ]
