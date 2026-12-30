@@ -1,16 +1,5 @@
 [
   {
-    "title": "Ghost Riders (Outlaws album)",
-    "keywords": [
-      "ghost",
-      "riders",
-      "outlaws",
-      "album"
-    ],
-    "source": "wikipedia",
-    "timestamp": "2026-12-10T03:45:20Z"
-  },
-  {
     "title": "What is a fundamental element of the Gothic style of architecture?",
     "keywords": [
       "art",
@@ -549,5 +538,17 @@
     ],
     "source": "ai",
     "timestamp": "2026-12-30T11:00:40Z"
+  },
+  {
+    "title": "Don't You Worry My Little Pet",
+    "keywords": [
+      "don't",
+      "you",
+      "worry",
+      "my",
+      "little"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-30T15:15:28Z"
   }
 ]
