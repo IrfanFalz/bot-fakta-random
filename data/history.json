@@ -1,17 +1,5 @@
 [
   {
-    "title": "What prime number comes next after 19?",
-    "keywords": [
-      "science",
-      "mathematics",
-      "prime",
-      "number",
-      "comes"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-09T18:45:22Z"
-  },
-  {
     "title": "Ghost Riders (Outlaws album)",
     "keywords": [
       "ghost",
@@ -549,5 +537,17 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-29T14:45:30Z"
+  },
+  {
+    "title": "mengapa kucing bisa “melompat” lebih tinggi daripada tinggi tubuhnya ketika menjemput cahaya laser yang bergerak cepat",
+    "keywords": [
+      "mengapa",
+      "kucing",
+      "bisa",
+      "melompat",
+      "lebih"
+    ],
+    "source": "ai",
+    "timestamp": "2026-12-30T11:00:40Z"
   }
 ]
