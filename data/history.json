@@ -1,17 +1,5 @@
 [
   {
-    "title": "What is a fundamental element of the Gothic style of architecture?",
-    "keywords": [
-      "art",
-      "fundamental",
-      "element",
-      "gothic",
-      "style"
-    ],
-    "source": "trivia",
-    "timestamp": "2026-12-10T05:45:21Z"
-  },
-  {
     "title": "kenapa kucing bisa “menggigit” listrik statis saat menyentuh permukaan plastik, padahal mereka tidak punya saraf listrik khusus",
     "keywords": [
       "kucing",
@@ -550,5 +538,15 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-30T15:15:28Z"
+  },
+  {
+    "title": "Durban Street Circuit",
+    "keywords": [
+      "durban",
+      "street",
+      "circuit"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-31T11:15:29Z"
   }
 ]
