@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa kucing bisa “menggigit” listrik statis saat menyentuh permukaan plastik, padahal mereka tidak punya saraf listrik khusus",
-    "keywords": [
-      "kucing",
-      "bisa",
-      "menggigit",
-      "listrik",
-      "statis"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-10T21:15:24Z"
-  },
-  {
     "title": "Technosexual",
     "keywords": [
       "technosexual"
@@ -548,5 +536,14 @@
     ],
     "source": "wikipedia",
     "timestamp": "2026-12-31T11:15:29Z"
+  },
+  {
+    "title": "Egil's Saga",
+    "keywords": [
+      "egil's",
+      "saga"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2026-12-31T18:30:33Z"
   }
 ]
