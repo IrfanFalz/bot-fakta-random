@@ -1,17 +1,5 @@
 [
   {
-    "title": "mengapa kucing bisa “melompat” lebih tinggi daripada tinggi tubuhnya ketika mereka mengejar cahaya laser",
-    "keywords": [
-      "mengapa",
-      "kucing",
-      "bisa",
-      "melompat",
-      "lebih"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-11T06:15:22Z"
-  },
-  {
     "title": "kenapa kucing bisa “melompat” jauh lebih tinggi daripada anjing meski berat badan mereka hampir sama",
     "keywords": [
       "kucing",
@@ -549,5 +537,14 @@
     ],
     "source": "trivia",
     "timestamp": "2026-12-31T20:45:29Z"
+  },
+  {
+    "title": "Heaven Below",
+    "keywords": [
+      "heaven",
+      "below"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2027-01-01T17:00:36Z"
   }
 ]
