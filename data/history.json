@@ -1,17 +1,5 @@
 [
   {
-    "title": "kenapa kucing bisa “melompat” jauh lebih tinggi daripada anjing meski berat badan mereka hampir sama",
-    "keywords": [
-      "kucing",
-      "bisa",
-      "melompat",
-      "jauh",
-      "lebih"
-    ],
-    "source": "ai",
-    "timestamp": "2026-12-11T08:00:32Z"
-  },
-  {
     "title": "Who painted \"The Starry Night\"?",
     "keywords": [
       "art",
@@ -546,5 +534,14 @@
     ],
     "source": "wikipedia",
     "timestamp": "2027-01-01T17:00:36Z"
+  },
+  {
+    "title": "Wushi'er Bingfang",
+    "keywords": [
+      "wushi'er",
+      "bingfang"
+    ],
+    "source": "wikipedia",
+    "timestamp": "2027-01-02T01:30:31Z"
   }
 ]
